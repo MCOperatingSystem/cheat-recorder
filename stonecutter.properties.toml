@@ -1,0 +1,40 @@
+# One block per Minecraft version: the Fabric API it builds against and the Minecraft
+# versions its jar accepts (fabric.mod.json "minecraft"), and the ServerReplay it contains.
+deps.fabric_kotlin = "1.14.4+kotlin.2.5.0"
+deps.fabric_loader = "0.20.1"
+loomx.loom_version = "1.19-SNAPSHOT"
+
+["26.4"]
+deps.server_replay = "3.7.0+26.4"
+deps.fabric_api = "0.169.4+26.4"
+mod.mc_compat = "~26.4"
+
+["26.3"]
+deps.server_replay = "3.6.0+26.3"
+deps.fabric_api = "0.169.4+26.3"
+mod.mc_compat = "~26.3"
+
+["26.2"]
+deps.server_replay = "3.5.2+26.2"
+deps.fabric_api = "0.161.2+26.2"
+mod.mc_compat = "~26.2"
+
+["26.1.2"]
+deps.server_replay = "3.4.3+26.1"
+deps.fabric_api = "0.155.5+26.1.2"
+mod.mc_compat = "26.1.2"
+
+["26.1.1"]
+deps.server_replay = "3.4.3+26.1"
+deps.fabric_api = "0.145.4+26.1.1"
+mod.mc_compat = "26.1.1"
+
+["26.1"]
+deps.server_replay = "3.4.3+26.1"
+deps.fabric_api = "0.145.1+26.1"
+mod.mc_compat = "26.1"
+
+["1.21.11"]
+deps.server_replay = "3.3.1+1.21.11"
+deps.fabric_api = "0.141.7+1.21.11"
+mod.mc_compat = "1.21.11"

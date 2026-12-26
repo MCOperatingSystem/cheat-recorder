@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "cheatrecorder",
+	"version": "${version}",
+	"name": "Cheat Recorder",
+	"description": "Records every player on the server as Flashback replays and marks the moments worth checking for cheats. Only the server needs it.",
+	"authors": ["Kinggregv2"],
+	"contact": {
+		"sources": "https://github.com/MCOperatingSystem/cheat-recorder"
+	},
+	"license": "GPL-3.0-or-later",
+	"environment": "server",
+	"entrypoints": {
+		"main": ["net.kinggregv.cheatrecorder.CheatRecorder"]
+	},
+	"mixins": ["cheatrecorder.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "${minecraft}",
+		"java": ">=${java}",
+		"fabric-api": "*",
+		"server-replay": "*"
+	}
+}
