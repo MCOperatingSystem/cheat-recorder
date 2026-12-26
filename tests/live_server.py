@@ -123,6 +123,8 @@ class Client:
             self.send(self.state, "pong", body)
         elif name == "login":
             self.id = struct.unpack_from(">i", body)[0]
+        elif name == "chunk_batch_finished":
+            self.send("play", "chunk_batch_received", struct.pack(">f", 20))
         elif name == "player_position":
             self.accept_teleport(body)
             if not self.joined.is_set():
